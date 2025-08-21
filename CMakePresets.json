@@ -13,5 +13,11 @@
                 "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/arm-none-eabi-gcc.cmake"
             }
         }
-    ]
+    ],
+	"buildPresets": [
+		{
+			"name": "STM32F4xx",
+			"configurePreset": "STM32F4xx"
+		}
+	]
 }

@@ -1,0 +1,364 @@
+
+Discarded input sections
+
+ .text          0x00000000       0x1c CMakeFiles/STM32F4xx.dir/main.c.obj
+ .data          0x00000000        0x0 CMakeFiles/STM32F4xx.dir/main.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/STM32F4xx.dir/main.c.obj
+ .text          0x00000000        0x0 CMakeFiles/STM32F4xx.dir/asm/vector_table.s.obj
+ .data          0x00000000        0x0 CMakeFiles/STM32F4xx.dir/asm/vector_table.s.obj
+ .bss           0x00000000        0x0 CMakeFiles/STM32F4xx.dir/asm/vector_table.s.obj
+ .data          0x00000000        0x0 CMakeFiles/STM32F4xx.dir/asm/startup.s.obj
+ .bss           0x00000000        0x0 CMakeFiles/STM32F4xx.dir/asm/startup.s.obj
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00080000         xr
+RAM              0x20000000         0x00020000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD CMakeFiles/STM32F4xx.dir/main.c.obj
+LOAD CMakeFiles/STM32F4xx.dir/asm/vector_table.s.obj
+LOAD CMakeFiles/STM32F4xx.dir/asm/startup.s.obj
+                0x20020000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+
+.isr_vector     0x08000000      0x414
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x414 CMakeFiles/STM32F4xx.dir/asm/vector_table.s.obj
+                0x08000000                vector_table
+                0x08000400                NMI_Handler
+                0x08000402                HardFault_Handler
+                0x08000404                MemManage_Handler
+                0x08000406                BusFault_Handler
+                0x08000408                UsageFault_Handler
+                0x0800040a                SVC_Handler
+                0x0800040c                DebugMon_Handler
+                0x0800040e                PendSV_Handler
+                0x08000410                SysTick_Handler
+                0x08000412                IRQ108_Handler
+                0x08000412                IRQ174_Handler
+                0x08000412                IRQ139_Handler
+                0x08000412                IRQ145_Handler
+                0x08000412                IRQ173_Handler
+                0x08000412                IRQ138_Handler
+                0x08000412                IRQ5_Handler
+                0x08000412                IRQ176_Handler
+                0x08000412                IRQ0_Handler
+                0x08000412                IRQ35_Handler
+                0x08000412                IRQ113_Handler
+                0x08000412                IRQ73_Handler
+                0x08000412                IRQ151_Handler
+                0x08000412                IRQ116_Handler
+                0x08000412                IRQ208_Handler
+                0x08000412                IRQ150_Handler
+                0x08000412                IRQ115_Handler
+                0x08000412                IRQ53_Handler
+                0x08000412                IRQ94_Handler
+                0x08000412                IRQ90_Handler
+                0x08000412                IRQ16_Handler
+                0x08000412                IRQ4_Handler
+                0x08000412                IRQ152_Handler
+                0x08000412                IRQ117_Handler
+                0x08000412                IRQ25_Handler
+                0x08000412                IRQ75_Handler
+                0x08000412                IRQ23_Handler
+                0x08000412                IRQ45_Handler
+                0x08000412                IRQ72_Handler
+                0x08000412                IRQ60_Handler
+                0x08000412                IRQ175_Handler
+                0x08000412                IRQ70_Handler
+                0x08000412                IRQ221_Handler
+                0x08000412                IRQ190_Handler
+                0x08000412                IRQ155_Handler
+                0x08000412                IRQ71_Handler
+                0x08000412                IRQ46_Handler
+                0x08000412                IRQ210_Handler
+                0x08000412                IRQ212_Handler
+                0x08000412                IRQ219_Handler
+                0x08000412                IRQ95_Handler
+                0x08000412                IRQ78_Handler
+                0x08000412                IRQ185_Handler
+                0x08000412                IRQ148_Handler
+                0x08000412                IRQ133_Handler
+                0x08000412                IRQ22_Handler
+                0x08000412                IRQ163_Handler
+                0x08000412                IRQ126_Handler
+                0x08000412                IRQ80_Handler
+                0x08000412                IRQ49_Handler
+                0x08000412                IRQ29_Handler
+                0x08000412                IRQ232_Handler
+                0x08000412                IRQ20_Handler
+                0x08000412                IRQ199_Handler
+                0x08000412                IRQ122_Handler
+                0x08000412                IRQ48_Handler
+                0x08000412                IRQ121_Handler
+                0x08000412                IRQ81_Handler
+                0x08000412                IRQ194_Handler
+                0x08000412                IRQ159_Handler
+                0x08000412                IRQ74_Handler
+                0x08000412                IRQ58_Handler
+                0x08000412                IRQ13_Handler
+                0x08000412                IRQ87_Handler
+                0x08000412                IRQ67_Handler
+                0x08000412                IRQ182_Handler
+                0x08000412                IRQ239_Handler
+                0x08000412                IRQ204_Handler
+                0x08000412                IRQ130_Handler
+                0x08000412                IRQ111_Handler
+                0x08000412                IRQ134_Handler
+                0x08000412                IRQ166_Handler
+                0x08000412                IRQ129_Handler
+                0x08000412                IRQ54_Handler
+                0x08000412                IRQ222_Handler
+                0x08000412                IRQ233_Handler
+                0x08000412                IRQ142_Handler
+                0x08000412                IRQ105_Handler
+                0x08000412                IRQ140_Handler
+                0x08000412                IRQ103_Handler
+                0x08000412                IRQ30_Handler
+                0x08000412                IRQ84_Handler
+                0x08000412                IRQ21_Handler
+                0x08000412                IRQ195_Handler
+                0x08000412                IRQ225_Handler
+                0x08000412                IRQ177_Handler
+                0x08000412                IRQ156_Handler
+                0x08000412                IRQ89_Handler
+                0x08000412                IRQ223_Handler
+                0x08000412                IRQ201_Handler
+                0x08000412                IRQ36_Handler
+                0x08000412                IRQ31_Handler
+                0x08000412                IRQ28_Handler
+                0x08000412                IRQ44_Handler
+                0x08000412                IRQ52_Handler
+                0x08000412                IRQ63_Handler
+                0x08000412                IRQ184_Handler
+                0x08000412                IRQ147_Handler
+                0x08000412                IRQ205_Handler
+                0x08000412                IRQ167_Handler
+                0x08000412                IRQ215_Handler
+                0x08000412                IRQ79_Handler
+                0x08000412                IRQ2_Handler
+                0x08000412                IRQ168_Handler
+                0x08000412                IRQ96_Handler
+                0x08000412                IRQ99_Handler
+                0x08000412                IRQ55_Handler
+                0x08000412                IRQ10_Handler
+                0x08000412                IRQ85_Handler
+                0x08000412                IRQ211_Handler
+                0x08000412                IRQ203_Handler
+                0x08000412                IRQ187_Handler
+                0x08000412                IRQ153_Handler
+                0x08000412                IRQ118_Handler
+                0x08000412                IRQ216_Handler
+                0x08000412                IRQ189_Handler
+                0x08000412                IRQ76_Handler
+                0x08000412                IRQ83_Handler
+                0x08000412                IRQ162_Handler
+                0x08000412                IRQ125_Handler
+                0x08000412                IRQ234_Handler
+                0x08000412                IRQ220_Handler
+                0x08000412                IRQ102_Handler
+                0x08000412                IRQ169_Handler
+                0x08000412                IRQ181_Handler
+                0x08000412                IRQ144_Handler
+                0x08000412                IRQ107_Handler
+                0x08000412                IRQ112_Handler
+                0x08000412                IRQ32_Handler
+                0x08000412                IRQ24_Handler
+                0x08000412                IRQ64_Handler
+                0x08000412                IRQ191_Handler
+                0x08000412                IRQ179_Handler
+                0x08000412                IRQ33_Handler
+                0x08000412                IRQ82_Handler
+                0x08000412                IRQ198_Handler
+                0x08000412                IRQ180_Handler
+                0x08000412                IRQ143_Handler
+                0x08000412                IRQ106_Handler
+                0x08000412                IRQ200_Handler
+                0x08000412                IRQ238_Handler
+                0x08000412                IRQ42_Handler
+                0x08000412                IRQ1_Handler
+                0x08000412                IRQ165_Handler
+                0x08000412                IRQ128_Handler
+                0x08000412                IRQ37_Handler
+                0x08000412                IRQ161_Handler
+                0x08000412                IRQ124_Handler
+                0x08000412                IRQ171_Handler
+                0x08000412                IRQ136_Handler
+                0x08000412                IRQ88_Handler
+                0x08000412                IRQ160_Handler
+                0x08000412                IRQ123_Handler
+                0x08000412                IRQ192_Handler
+                0x08000412                IRQ157_Handler
+                0x08000412                IRQ93_Handler
+                0x08000412                IRQ19_Handler
+                0x08000412                IRQ226_Handler
+                0x08000412                IRQ61_Handler
+                0x08000412                IRQ235_Handler
+                0x08000412                IRQ131_Handler
+                0x08000412                IRQ206_Handler
+                0x08000412                IRQ141_Handler
+                0x08000412                IRQ104_Handler
+                0x08000412                IRQ101_Handler
+                0x08000412                IRQ224_Handler
+                0x08000412                IRQ6_Handler
+                0x08000412                IRQ231_Handler
+                0x08000412                IRQ15_Handler
+                0x08000412                IRQ92_Handler
+                0x08000412                IRQ18_Handler
+                0x08000412                IRQ218_Handler
+                0x08000412                IRQ236_Handler
+                0x08000412                IRQ47_Handler
+                0x08000412                IRQ230_Handler
+                0x08000412                IRQ183_Handler
+                0x08000412                IRQ146_Handler
+                0x08000412                IRQ109_Handler
+                0x08000412                IRQ237_Handler
+                0x08000412                IRQ56_Handler
+                0x08000412                IRQ11_Handler
+                0x08000412                IRQ202_Handler
+                0x08000412                IRQ229_Handler
+                0x08000412                IRQ34_Handler
+                0x08000412                IRQ197_Handler
+                0x08000412                IRQ154_Handler
+                0x08000412                IRQ119_Handler
+                0x08000412                IRQ62_Handler
+                0x08000412                IRQ172_Handler
+                0x08000412                IRQ137_Handler
+                0x08000412                IRQ40_Handler
+                0x08000412                IRQ110_Handler
+                0x08000412                IRQ188_Handler
+                0x08000412                IRQ227_Handler
+                0x08000412                IRQ59_Handler
+                0x08000412                IRQ14_Handler
+                0x08000412                IRQ66_Handler
+                0x08000412                IRQ77_Handler
+                0x08000412                IRQ50_Handler
+                0x08000412                IRQ213_Handler
+                0x08000412                IRQ217_Handler
+                0x08000412                IRQ164_Handler
+                0x08000412                IRQ127_Handler
+                0x08000412                IRQ9_Handler
+                0x08000412                IRQ39_Handler
+                0x08000412                IRQ7_Handler
+                0x08000412                IRQ97_Handler
+                0x08000412                IRQ57_Handler
+                0x08000412                IRQ12_Handler
+                0x08000412                IRQ68_Handler
+                0x08000412                IRQ132_Handler
+                0x08000412                IRQ98_Handler
+                0x08000412                IRQ8_Handler
+                0x08000412                IRQ196_Handler
+                0x08000412                IRQ38_Handler
+                0x08000412                IRQ207_Handler
+                0x08000412                IRQ3_Handler
+                0x08000412                IRQ41_Handler
+                0x08000412                IRQ114_Handler
+                0x08000412                IRQ193_Handler
+                0x08000412                IRQ158_Handler
+                0x08000412                IRQ27_Handler
+                0x08000412                IRQ209_Handler
+                0x08000412                IRQ65_Handler
+                0x08000412                IRQ51_Handler
+                0x08000412                IRQ186_Handler
+                0x08000412                IRQ149_Handler
+                0x08000412                IRQ26_Handler
+                0x08000412                IRQ91_Handler
+                0x08000412                IRQ17_Handler
+                0x08000412                IRQ228_Handler
+                0x08000412                IRQ178_Handler
+                0x08000412                IRQ170_Handler
+                0x08000412                IRQ135_Handler
+                0x08000412                IRQ69_Handler
+                0x08000412                IRQ100_Handler
+                0x08000412                IRQ86_Handler
+                0x08000412                IRQ120_Handler
+                0x08000412                IRQ43_Handler
+                0x08000412                IRQ214_Handler
+
+.text           0x08000414       0x48
+ *(.text)
+ .text          0x08000414       0x48 CMakeFiles/STM32F4xx.dir/asm/startup.s.obj
+                0x08000414                Reset_Handler
+ *(.rodata*)
+ *(.init)
+ *(.fini)
+                [0x00000000]                      _sidata = LOADADDR (.data)
+
+.glue_7         0x0800045c        0x0
+ .glue_7        0x0800045c        0x0 linker stubs
+
+.glue_7t        0x0800045c        0x0
+ .glue_7t       0x0800045c        0x0 linker stubs
+
+.vfp11_veneer   0x0800045c        0x0
+ .vfp11_veneer  0x0800045c        0x0 linker stubs
+
+.v4_bx          0x0800045c        0x0
+ .v4_bx         0x0800045c        0x0 linker stubs
+
+.text.startup   0x0800045c       0x40
+ .text.startup  0x0800045c       0x40 CMakeFiles/STM32F4xx.dir/main.c.obj
+                0x0800045c                main
+
+.iplt           0x0800049c        0x0
+ .iplt          0x0800049c        0x0 CMakeFiles/STM32F4xx.dir/asm/vector_table.s.obj
+
+.rel.dyn        0x0800049c        0x0
+ .rel.iplt      0x0800049c        0x0 CMakeFiles/STM32F4xx.dir/asm/vector_table.s.obj
+
+.data           0x20000000        0x0 load address 0x00000000
+                0x20000000                        _sdata = .
+ *(.data*)
+                0x20000000                        _edata = .
+
+.igot.plt       0x20000000        0x0
+ .igot.plt      0x20000000        0x0 CMakeFiles/STM32F4xx.dir/asm/vector_table.s.obj
+
+.bss            0x20000000        0x0
+                0x20000000                        _sbss = .
+ *(.bss*)
+ *(COMMON)
+                0x20000000                        _ebss = .
+OUTPUT(STM32F4xx elf32-littlearm)
+LOAD linker stubs
+
+.debug_info     0x00000000      0x3b0
+ .debug_info    0x00000000      0x3b0 CMakeFiles/STM32F4xx.dir/main.c.obj
+
+.debug_abbrev   0x00000000      0x117
+ .debug_abbrev  0x00000000      0x117 CMakeFiles/STM32F4xx.dir/main.c.obj
+
+.debug_aranges  0x00000000       0x28
+ .debug_aranges
+                0x00000000       0x28 CMakeFiles/STM32F4xx.dir/main.c.obj
+
+.debug_rnglists
+                0x00000000       0x25
+ .debug_rnglists
+                0x00000000       0x25 CMakeFiles/STM32F4xx.dir/main.c.obj
+
+.debug_line     0x00000000      0x21e
+ .debug_line    0x00000000      0x21e CMakeFiles/STM32F4xx.dir/main.c.obj
+
+.debug_str      0x00000000      0x2d1
+ .debug_str     0x00000000      0x2d1 CMakeFiles/STM32F4xx.dir/main.c.obj
+                                0x313 (size before relaxing)
+
+.comment        0x00000000       0x46
+ .comment       0x00000000       0x46 CMakeFiles/STM32F4xx.dir/main.c.obj
+                                 0x47 (size before relaxing)
+
+.ARM.attributes
+                0x00000000       0x32
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/STM32F4xx.dir/main.c.obj
+ .ARM.attributes
+                0x00000034       0x25 CMakeFiles/STM32F4xx.dir/asm/vector_table.s.obj
+ .ARM.attributes
+                0x00000059       0x25 CMakeFiles/STM32F4xx.dir/asm/startup.s.obj
+
+.debug_frame    0x00000000       0x38
+ .debug_frame   0x00000000       0x38 CMakeFiles/STM32F4xx.dir/main.c.obj

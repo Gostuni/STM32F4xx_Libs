@@ -1,3 +1,7 @@
+#pragma once
+
+#include <stdint.h>
+
 // Base RCC memory address
 #define RCC_BASE_ADDRESS 0x40023800UL
 
