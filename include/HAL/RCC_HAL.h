@@ -1,6 +1,7 @@
 #pragma once
 
-#include "STM32_RCC_Registers.h"
+#include "LL/STM32_RCC_Registers.h"
+#include "LL/STM32_GPIO_Registers.h"
 
 typedef enum  {
     // [Enable bit shift] [Ready bit shift] [Set sys clock value]
@@ -22,8 +23,15 @@ typedef enum {
 #define CLK_SW(x) ((x & 0xFF))
 #define CLK_TIMEOUT 100000
 
+// Non-Inline
+int enable_clock(Clock clk);
+void set_sysclock_source(Sysclk_Source source); // TODO: Turn clock on and wait for ready
 
-static inline int enable_clock(Clock clk);
-static inline void set_sysclock_source(Sysclk_Source source); // TODO: Turn clock on and wait for ready
-static inline void enable_port_clock(GPIO_PORT_LITERAL portNum);
-static inline void disable_port_clock(GPIO_PORT_LITERAL portNum);
+// Inline
+static inline void enable_port_clock(GPIO_PORT_LITERAL portNum) {
+    RCC->AHB1ENR |= (0x1 << portNum);
+}
+
+static inline void disable_port_clock(GPIO_PORT_LITERAL portNum) {
+    RCC->AHB1ENR &= (0x0 << portNum);
+}

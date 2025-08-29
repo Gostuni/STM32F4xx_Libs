@@ -45,6 +45,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
@@ -100,6 +102,12 @@ events:
       - "C:/Program Files/CMake/bin/gmake.com"
       - "C:/Program Files/CMake/bin/gmake.exe"
       - "C:/Program Files/CMake/bin/gmake"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/gmake.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/gmake.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/gmake"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/gmake.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/gmake.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/gmake"
       - "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/gmake.com"
       - "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/gmake.exe"
       - "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/gmake"
@@ -172,6 +180,12 @@ events:
       - "C:/Program Files/CMake/bin/make.com"
       - "C:/Program Files/CMake/bin/make.exe"
       - "C:/Program Files/CMake/bin/make"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/make.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/make.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/make"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/make.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/make.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/make"
       - "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/make.com"
       - "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/make.exe"
       - "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/make"
@@ -194,6 +208,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -238,6 +254,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
@@ -293,6 +311,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc"
       - "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.com"
     found: "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe"
     search_context:
@@ -312,6 +336,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -363,6 +389,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -456,6 +484,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -524,6 +554,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -552,6 +584,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -598,6 +632,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -626,6 +662,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -672,6 +710,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -700,6 +740,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -746,6 +788,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -774,6 +818,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -820,6 +866,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -848,6 +896,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -894,6 +944,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -922,6 +974,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -968,6 +1022,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -996,6 +1052,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -1042,6 +1100,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -1099,6 +1159,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-dlltool.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-dlltool.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-dlltool"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-dlltool.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-dlltool.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-dlltool"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-dlltool.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-dlltool.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-dlltool"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-dlltool.com"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-dlltool.exe"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-dlltool"
@@ -1171,6 +1237,12 @@ events:
       - "C:/Program Files/CMake/bin/dlltool.com"
       - "C:/Program Files/CMake/bin/dlltool.exe"
       - "C:/Program Files/CMake/bin/dlltool"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/dlltool.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/dlltool.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/dlltool"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/dlltool.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/dlltool.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/dlltool"
       - "C:/Users/Ostunid/scoop/shims/dlltool.com"
       - "C:/Users/Ostunid/scoop/shims/dlltool.exe"
       - "C:/Users/Ostunid/scoop/shims/dlltool"
@@ -1213,6 +1285,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -1259,6 +1333,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -1287,6 +1363,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -1333,6 +1411,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -1390,6 +1470,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-tapi.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-tapi.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-tapi"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-tapi.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-tapi.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-tapi"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-tapi.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-tapi.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-tapi"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-tapi.com"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-tapi.exe"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-tapi"
@@ -1462,6 +1548,12 @@ events:
       - "C:/Program Files/CMake/bin/tapi.com"
       - "C:/Program Files/CMake/bin/tapi.exe"
       - "C:/Program Files/CMake/bin/tapi"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/tapi.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/tapi.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/tapi"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/tapi.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/tapi.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/tapi"
       - "C:/Users/Ostunid/scoop/shims/tapi.com"
       - "C:/Users/Ostunid/scoop/shims/tapi.exe"
       - "C:/Users/Ostunid/scoop/shims/tapi"
@@ -1504,6 +1596,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -1552,6 +1646,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -1609,6 +1705,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar-14.3.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar-14.3.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar-14.3"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar-14.3.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar-14.3.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar-14.3"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar-14.3.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar-14.3.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar-14.3"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar-14.3.com"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar-14.3.exe"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar-14.3"
@@ -1681,6 +1783,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar-14.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar-14.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar-14"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar-14.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar-14.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar-14"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar-14.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar-14.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar-14"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar-14.com"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar-14.exe"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar-14"
@@ -1753,6 +1861,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar14.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar14.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar14"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar14.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar14.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar14"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar14.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar14.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar14"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar14.com"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar14.exe"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar14"
@@ -1796,6 +1910,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -1844,6 +1960,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -1901,6 +2019,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib-14.3.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib-14.3.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib-14.3"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib-14.3.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib-14.3.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib-14.3"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib-14.3.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib-14.3.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib-14.3"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib-14.3.com"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib-14.3.exe"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib-14.3"
@@ -1973,6 +2097,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib-14.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib-14.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib-14"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib-14.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib-14.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib-14"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib-14.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib-14.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib-14"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib-14.com"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib-14.exe"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib-14"
@@ -2045,6 +2175,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib14.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib14.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib14"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib14.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib14.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib14"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib14.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib14.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib14"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib14.com"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib14.exe"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib14"
@@ -2088,6 +2224,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -2132,6 +2270,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
@@ -2187,6 +2327,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc"
       - "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.com"
     found: "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe"
     search_context:
@@ -2206,6 +2352,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -2267,6 +2415,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -2324,6 +2474,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar-.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar-.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar-"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar-.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar-.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar-"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar-.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar-.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar-"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar-.com"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar-.exe"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar-"
@@ -2396,6 +2552,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar-.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar-.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ar-"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar-.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar-.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ar-"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar-.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar-.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ar-"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar-.com"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar-.exe"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ar-"
@@ -2439,6 +2601,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -2487,6 +2651,8 @@ events:
       - "C:/Program Files/PuTTY/"
       - "C:/Program Files/Microchip/xc8/v2.36/bin/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/Ostunid/scoop/shims/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/Scripts/"
       - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python313/"
@@ -2544,6 +2710,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib-.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib-.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib-"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib-.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib-.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib-"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib-.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib-.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib-"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib-.com"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib-.exe"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib-"
@@ -2616,6 +2788,12 @@ events:
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib-.com"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib-.exe"
       - "C:/Program Files/CMake/bin/arm-none-eabi-gcc-ranlib-"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib-.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib-.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/Scripts/arm-none-eabi-gcc-ranlib-"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib-.com"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib-.exe"
+      - "C:/Users/Ostunid/AppData/Local/Programs/Python/Python310/arm-none-eabi-gcc-ranlib-"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib-.com"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib-.exe"
       - "C:/Users/Ostunid/scoop/shims/arm-none-eabi-gcc-ranlib-"
@@ -2659,6 +2837,8 @@ events:
         - "C:\\Program Files\\PuTTY\\"
         - "C:\\Program Files\\Microchip\\xc8\\v2.36\\bin"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python310\\"
         - "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.3 rel1\\bin"
         - "C:\\Users\\Ostunid\\scoop\\shims"
         - "C:\\Users\\Ostunid\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
@@ -2677,8 +2857,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-j9rk2j"
-      binary: "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-j9rk2j"
+      source: "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69"
+      binary: "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69"
     cmakeVariables:
       CMAKE_C_FLAGS: "-mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -O2 -g"
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -2687,13 +2867,13 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-j9rk2j'
+        Change Dir: 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69'
         
-        Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/Users/Ostunid/scoop/shims/make.exe -f Makefile cmTC_3a989/fast
-        C:/Users/Ostunid/scoop/apps/avr-gcc/current/bin/make  -f CMakeFiles/cmTC_3a989.dir/build.make CMakeFiles/cmTC_3a989.dir/build
-        make[1]: Entering directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-j9rk2j'
-        Building C object CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj
-        "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe"   -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -O2 -g    -v -o CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj -c "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c"
+        Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/Users/Ostunid/scoop/shims/make.exe -f Makefile cmTC_2cf37/fast
+        C:/Users/Ostunid/scoop/apps/avr-gcc/current/bin/make  -f CMakeFiles/cmTC_2cf37.dir/build.make CMakeFiles/cmTC_2cf37.dir/build
+        make[1]: Entering directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69'
+        Building C object CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj
+        "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe"   -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -O2 -g    -v -o CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj -c "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c"
         Using built-in specs.
         COLLECT_GCC=C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe
         Target: arm-none-eabi
@@ -2701,8 +2881,8 @@ events:
         Thread model: single
         Supported LTO compression algorithms: zlib
         gcc version 14.3.1 20250623 (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_3a989.dir/'
-         C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/arm-none-eabi/14.3.1/cc1.exe -quiet -v -imultilib thumb/v7e-m+fp/hard -iprefix C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/ -isysroot C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi -D__USES_INITFINI__ C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_3a989.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlibarch=armv7e-m+fp -march=armv7e-m+fp -g -O2 -version -o C:\\Users\\Ostunid\\AppData\\Local\\Temp\\ccXrlLAi.s
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_2cf37.dir/'
+         C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/arm-none-eabi/14.3.1/cc1.exe -quiet -v -imultilib thumb/v7e-m+fp/hard -iprefix C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/ -isysroot C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi -D__USES_INITFINI__ C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_2cf37.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlibarch=armv7e-m+fp -march=armv7e-m+fp -g -O2 -version -o C:\\Users\\Ostunid\\AppData\\Local\\Temp\\ccNdQ71D.s
         GNU C17 (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) version 14.3.1 20250623 (arm-none-eabi)
         	compiled by GNU C version 10-win32 20220113, GMP version 6.2.1, MPFR version 3.1.6, MPC version 1.0.3, isl version isl-0.15-1-g835ea3a-GMP
         
@@ -2719,18 +2899,18 @@ events:
          C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include
         End of search list.
         Compiler executable checksum: b7d3e61a3c100ce920bcfa732511112e
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_3a989.dir/'
-         C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/as.exe -v -march=armv7e-m+fp -mfloat-abi=hard -mfpu=fpv4-sp-d16 -meabi=5 -o CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj C:\\Users\\Ostunid\\AppData\\Local\\Temp\\ccXrlLAi.s
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_2cf37.dir/'
+         C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/as.exe -v -march=armv7e-m+fp -mfloat-abi=hard -mfpu=fpv4-sp-d16 -meabi=5 -o CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj C:\\Users\\Ostunid\\AppData\\Local\\Temp\\ccNdQ71D.s
         GNU assembler version 2.44.0 (arm-none-eabi) using BFD version (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 2.44.0.20250616
         COMPILER_PATH=C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/arm-none-eabi/14.3.1/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/
         LIBRARY_PATH=C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi/lib/thumb/v7e-m+fp/hard/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi/lib/
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.'
-        Linking C static library libcmTC_3a989.a
-        "C:/Program Files/CMake/bin/cmake.exe" -P CMakeFiles/cmTC_3a989.dir/cmake_clean_target.cmake
-        "C:/Program Files/CMake/bin/cmake.exe" -E cmake_link_script CMakeFiles/cmTC_3a989.dir/link.txt --verbose=1
-        "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ar.exe" qc libcmTC_3a989.a CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj
-        "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ranlib.exe" libcmTC_3a989.a
-        make[1]: Leaving directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-j9rk2j'
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.'
+        Linking C static library libcmTC_2cf37.a
+        "C:/Program Files/CMake/bin/cmake.exe" -P CMakeFiles/cmTC_2cf37.dir/cmake_clean_target.cmake
+        "C:/Program Files/CMake/bin/cmake.exe" -E cmake_link_script CMakeFiles/cmTC_2cf37.dir/link.txt --verbose=1
+        "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ar.exe" qc libcmTC_2cf37.a CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj
+        "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ranlib.exe" libcmTC_2cf37.a
+        make[1]: Leaving directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69'
         
       exitCode: 0
   -
@@ -2763,13 +2943,13 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-j9rk2j']
+        ignore line: [Change Dir: 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69']
         ignore line: []
-        ignore line: [Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/Users/Ostunid/scoop/shims/make.exe -f Makefile cmTC_3a989/fast]
-        ignore line: [C:/Users/Ostunid/scoop/apps/avr-gcc/current/bin/make  -f CMakeFiles/cmTC_3a989.dir/build.make CMakeFiles/cmTC_3a989.dir/build]
-        ignore line: [make[1]: Entering directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-j9rk2j']
-        ignore line: [Building C object CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj]
-        ignore line: ["C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe"   -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -O2 -g    -v -o CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj -c "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c"]
+        ignore line: [Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/Users/Ostunid/scoop/shims/make.exe -f Makefile cmTC_2cf37/fast]
+        ignore line: [C:/Users/Ostunid/scoop/apps/avr-gcc/current/bin/make  -f CMakeFiles/cmTC_2cf37.dir/build.make CMakeFiles/cmTC_2cf37.dir/build]
+        ignore line: [make[1]: Entering directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69']
+        ignore line: [Building C object CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj]
+        ignore line: ["C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe"   -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -O2 -g    -v -o CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj -c "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c"]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe]
         ignore line: [Target: arm-none-eabi]
@@ -2777,8 +2957,8 @@ events:
         ignore line: [Thread model: single]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 14.3.1 20250623 (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_3a989.dir/']
-        ignore line: [ C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/arm-none-eabi/14.3.1/cc1.exe -quiet -v -imultilib thumb/v7e-m+fp/hard -iprefix C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/ -isysroot C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi -D__USES_INITFINI__ C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_3a989.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlibarch=armv7e-m+fp -march=armv7e-m+fp -g -O2 -version -o C:\\Users\\Ostunid\\AppData\\Local\\Temp\\ccXrlLAi.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_2cf37.dir/']
+        ignore line: [ C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/arm-none-eabi/14.3.1/cc1.exe -quiet -v -imultilib thumb/v7e-m+fp/hard -iprefix C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/ -isysroot C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi -D__USES_INITFINI__ C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_2cf37.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlibarch=armv7e-m+fp -march=armv7e-m+fp -g -O2 -version -o C:\\Users\\Ostunid\\AppData\\Local\\Temp\\ccNdQ71D.s]
         ignore line: [GNU C17 (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) version 14.3.1 20250623 (arm-none-eabi)]
         ignore line: [	compiled by GNU C version 10-win32 20220113  GMP version 6.2.1  MPFR version 3.1.6  MPC version 1.0.3  isl version isl-0.15-1-g835ea3a-GMP]
         ignore line: []
@@ -2795,8 +2975,8 @@ events:
         ignore line: [ C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: b7d3e61a3c100ce920bcfa732511112e]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_3a989.dir/']
-        ignore line: [ C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/as.exe -v -march=armv7e-m+fp -mfloat-abi=hard -mfpu=fpv4-sp-d16 -meabi=5 -o CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj C:\\Users\\Ostunid\\AppData\\Local\\Temp\\ccXrlLAi.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_2cf37.dir/']
+        ignore line: [ C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/as.exe -v -march=armv7e-m+fp -mfloat-abi=hard -mfpu=fpv4-sp-d16 -meabi=5 -o CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj C:\\Users\\Ostunid\\AppData\\Local\\Temp\\ccNdQ71D.s]
         ignore line: [GNU assembler version 2.44.0 (arm-none-eabi) using BFD version (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 2.44.0.20250616]
         ignore line: [COMPILER_PATH=C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/arm-none-eabi/14.3.1/]
         ignore line: [C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/]
@@ -2808,13 +2988,13 @@ events:
         ignore line: [C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/]
         ignore line: [C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/]
         ignore line: [C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C static library libcmTC_3a989.a]
-        ignore line: ["C:/Program Files/CMake/bin/cmake.exe" -P CMakeFiles/cmTC_3a989.dir/cmake_clean_target.cmake]
-        ignore line: ["C:/Program Files/CMake/bin/cmake.exe" -E cmake_link_script CMakeFiles/cmTC_3a989.dir/link.txt --verbose=1]
-        ignore line: ["C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ar.exe" qc libcmTC_3a989.a CMakeFiles/cmTC_3a989.dir/CMakeCCompilerABI.c.obj]
-        ignore line: ["C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ranlib.exe" libcmTC_3a989.a]
-        ignore line: [make[1]: Leaving directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-j9rk2j']
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C static library libcmTC_2cf37.a]
+        ignore line: ["C:/Program Files/CMake/bin/cmake.exe" -P CMakeFiles/cmTC_2cf37.dir/cmake_clean_target.cmake]
+        ignore line: ["C:/Program Files/CMake/bin/cmake.exe" -E cmake_link_script CMakeFiles/cmTC_2cf37.dir/link.txt --verbose=1]
+        ignore line: ["C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ar.exe" qc libcmTC_2cf37.a CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj]
+        ignore line: ["C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ranlib.exe" libcmTC_2cf37.a]
+        ignore line: [make[1]: Leaving directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69']
         ignore line: []
         ignore line: []
         implicit libs: []

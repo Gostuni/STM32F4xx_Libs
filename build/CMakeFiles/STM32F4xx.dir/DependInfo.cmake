@@ -21,6 +21,9 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/main.c" "CMakeFiles/STM32F4xx.dir/main.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/main.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/RCC_HAL.c" "CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/Timers_HAL.c" "CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/Interrupts/Timer_Interrupts.c" "CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

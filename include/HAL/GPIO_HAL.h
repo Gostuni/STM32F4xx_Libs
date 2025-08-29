@@ -1,7 +1,6 @@
 #pragma once
 
-#include "STM32_GPIO_Registers.h"
-
+#include "LL/STM32_GPIO_Registers.h"
 
 typedef enum {
     INPUT = 0x00,
@@ -32,7 +31,13 @@ typedef enum {
     PIN13,
     PIN14,
     PIN15
-}Port_Pin
+}Port_Pin;
 
-static inline void set_pin_mode(GPIO_TypeDef *gpioPort, Port_Pin pinNum, Pin_Mode pinMode);
-static inline void set_pin_output(GPIO_TypeDef *gpioPort, Port_Pin pinNum, Output_Value value);
+// Inline
+static inline void set_pin_mode(GPIO_TypeDef *gpioPort, Port_Pin pinNum, Pin_Mode pinMode) {
+    gpioPort->MODER &= ~(0x3 << (2 * pinNum)); // Clear mode bits
+    gpioPort->MODER |= (pinMode << (2 * pinNum));
+}
+static inline void set_pin_output(GPIO_TypeDef *gpioPort, Port_Pin pinNum, Output_Value value) {
+    gpioPort->ODR ^= (value << pinNum);
+}

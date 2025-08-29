@@ -22,7 +22,7 @@ typedef enum {
 	PORT_F,
 	PORT_G,
 	PORT_H
-} GPIO_PORT_LITERAL;
+}GPIO_PORT_LITERAL;
 
 typedef struct {
     volatile uint32_t MODER;   // Offset 0x00

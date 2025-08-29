@@ -1,6 +1,6 @@
-#include "Timer_Interrups.h"
+#include "Interrupts/Timer_Interrupts.h"
 
-sys_tick_ms = 0;
+volatile uint32_t sys_tick_ms = 0;
 
 void SysTick_Handler(void) {
     sys_tick_ms++;

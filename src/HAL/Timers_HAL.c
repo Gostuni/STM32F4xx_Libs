@@ -1,6 +1,6 @@
-#include "Timers_HAL.h"
+#include "HAL/Timers_HAL.h"
 
-static inline void set_systick_timer(STK_CLK_SRC stk_source, uint32_t ms_interval, uint32_t hse_speed) {
+void set_systick_timer(STK_CLK_SRC stk_source, uint32_t ms_interval, uint32_t hse_speed) {
     static const uint16_t AHBTable[16] = {
         1, 1, 1, 1, 1, 1, 1, 1,
         2, 4, 8, 16, 64, 128, 256, 512
@@ -21,7 +21,7 @@ static inline void set_systick_timer(STK_CLK_SRC stk_source, uint32_t ms_interva
             uint32_t pll_n = ((RCC->PLLCFGR >> 6) & 0x1FF);
             uint32_t pll_p = 2 * (((RCC->PLLCFGR >> 16) & 0x3) + 1);
 
-            sys_clk_freq = (uint32_t)( ((uint64_t)src_speed * pll_n) / (pll_m * pll_p) );
+            sys_clk_freq = (uint32_t)( (src_speed * pll_n) / (pll_m * pll_p) );
             break;
         }
         case 0b01:
@@ -50,7 +50,7 @@ static inline void set_systick_timer(STK_CLK_SRC stk_source, uint32_t ms_interva
     STK->LOAD = reload_val;
 }
 
-static inline void enable_systick_timer(int enable_interrupt) {
+void enable_systick_timer(int enable_interrupt) {
     set_systick_timer(AHB, 1, 0);
 
     STK->CTRL |= (0x1 << CTRL_ENABLE);
@@ -60,11 +60,7 @@ static inline void enable_systick_timer(int enable_interrupt) {
     }
 }
 
-static inline void disable_systick_timer(void) {
+void disable_systick_timer(void) {
     STK->CTRL &= ~(0x1 << CTRL_ENABLE);
     STK->VAL = 0;
-}
-
-static inline int read_count_flag(void) {
-    return (STK->CTRL >> CTRL_COUNT_FLAG) & 1;
 }

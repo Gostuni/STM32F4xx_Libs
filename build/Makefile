@@ -169,6 +169,78 @@ main.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/main.c.s
 .PHONY : main.c.s
 
+src/HAL/RCC_HAL.obj: src/HAL/RCC_HAL.c.obj
+.PHONY : src/HAL/RCC_HAL.obj
+
+# target to build an object file
+src/HAL/RCC_HAL.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj
+.PHONY : src/HAL/RCC_HAL.c.obj
+
+src/HAL/RCC_HAL.i: src/HAL/RCC_HAL.c.i
+.PHONY : src/HAL/RCC_HAL.i
+
+# target to preprocess a source file
+src/HAL/RCC_HAL.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.i
+.PHONY : src/HAL/RCC_HAL.c.i
+
+src/HAL/RCC_HAL.s: src/HAL/RCC_HAL.c.s
+.PHONY : src/HAL/RCC_HAL.s
+
+# target to generate assembly for a file
+src/HAL/RCC_HAL.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.s
+.PHONY : src/HAL/RCC_HAL.c.s
+
+src/HAL/Timers_HAL.obj: src/HAL/Timers_HAL.c.obj
+.PHONY : src/HAL/Timers_HAL.obj
+
+# target to build an object file
+src/HAL/Timers_HAL.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj
+.PHONY : src/HAL/Timers_HAL.c.obj
+
+src/HAL/Timers_HAL.i: src/HAL/Timers_HAL.c.i
+.PHONY : src/HAL/Timers_HAL.i
+
+# target to preprocess a source file
+src/HAL/Timers_HAL.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.i
+.PHONY : src/HAL/Timers_HAL.c.i
+
+src/HAL/Timers_HAL.s: src/HAL/Timers_HAL.c.s
+.PHONY : src/HAL/Timers_HAL.s
+
+# target to generate assembly for a file
+src/HAL/Timers_HAL.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.s
+.PHONY : src/HAL/Timers_HAL.c.s
+
+src/Interrupts/Timer_Interrupts.obj: src/Interrupts/Timer_Interrupts.c.obj
+.PHONY : src/Interrupts/Timer_Interrupts.obj
+
+# target to build an object file
+src/Interrupts/Timer_Interrupts.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
+.PHONY : src/Interrupts/Timer_Interrupts.c.obj
+
+src/Interrupts/Timer_Interrupts.i: src/Interrupts/Timer_Interrupts.c.i
+.PHONY : src/Interrupts/Timer_Interrupts.i
+
+# target to preprocess a source file
+src/Interrupts/Timer_Interrupts.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.i
+.PHONY : src/Interrupts/Timer_Interrupts.c.i
+
+src/Interrupts/Timer_Interrupts.s: src/Interrupts/Timer_Interrupts.c.s
+.PHONY : src/Interrupts/Timer_Interrupts.s
+
+# target to generate assembly for a file
+src/Interrupts/Timer_Interrupts.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.s
+.PHONY : src/Interrupts/Timer_Interrupts.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -183,6 +255,15 @@ help:
 	@echo "... main.obj"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... src/HAL/RCC_HAL.obj"
+	@echo "... src/HAL/RCC_HAL.i"
+	@echo "... src/HAL/RCC_HAL.s"
+	@echo "... src/HAL/Timers_HAL.obj"
+	@echo "... src/HAL/Timers_HAL.i"
+	@echo "... src/HAL/Timers_HAL.s"
+	@echo "... src/Interrupts/Timer_Interrupts.obj"
+	@echo "... src/Interrupts/Timer_Interrupts.i"
+	@echo "... src/Interrupts/Timer_Interrupts.s"
 .PHONY : help
 
 

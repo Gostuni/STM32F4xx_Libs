@@ -112,11 +112,56 @@ CMakeFiles/STM32F4xx.dir/asm/startup.s.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/STM32F4xx.dir/asm/startup.s.s"
 	"C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe" $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S C:/Users/Ostunid/Desktop/STM32F4xx_Libs/asm/startup.s -o CMakeFiles/STM32F4xx.dir/asm/startup.s.s
 
+CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj: CMakeFiles/STM32F4xx.dir/flags.make
+CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj: C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/RCC_HAL.c
+CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj: CMakeFiles/STM32F4xx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj"
+	"C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe" $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj -MF CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj.d -o CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj -c C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/RCC_HAL.c
+
+CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.i"
+	"C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe" $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/RCC_HAL.c > CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.i
+
+CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.s"
+	"C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe" $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/RCC_HAL.c -o CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.s
+
+CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj: CMakeFiles/STM32F4xx.dir/flags.make
+CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj: C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/Timers_HAL.c
+CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj: CMakeFiles/STM32F4xx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj"
+	"C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe" $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj -MF CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj.d -o CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj -c C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/Timers_HAL.c
+
+CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.i"
+	"C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe" $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/Timers_HAL.c > CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.i
+
+CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.s"
+	"C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe" $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/Timers_HAL.c -o CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.s
+
+CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj: CMakeFiles/STM32F4xx.dir/flags.make
+CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj: C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/Interrupts/Timer_Interrupts.c
+CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj: CMakeFiles/STM32F4xx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj"
+	"C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe" $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj -MF CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj.d -o CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj -c C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/Interrupts/Timer_Interrupts.c
+
+CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.i"
+	"C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe" $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/Interrupts/Timer_Interrupts.c > CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.i
+
+CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.s"
+	"C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe" $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/Interrupts/Timer_Interrupts.c -o CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.s
+
 # Object files for target STM32F4xx
 STM32F4xx_OBJECTS = \
 "CMakeFiles/STM32F4xx.dir/main.c.obj" \
 "CMakeFiles/STM32F4xx.dir/asm/vector_table.s.obj" \
-"CMakeFiles/STM32F4xx.dir/asm/startup.s.obj"
+"CMakeFiles/STM32F4xx.dir/asm/startup.s.obj" \
+"CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj" \
+"CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj" \
+"CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj"
 
 # External object files for target STM32F4xx
 STM32F4xx_EXTERNAL_OBJECTS =
@@ -124,8 +169,11 @@ STM32F4xx_EXTERNAL_OBJECTS =
 STM32F4xx: CMakeFiles/STM32F4xx.dir/main.c.obj
 STM32F4xx: CMakeFiles/STM32F4xx.dir/asm/vector_table.s.obj
 STM32F4xx: CMakeFiles/STM32F4xx.dir/asm/startup.s.obj
+STM32F4xx: CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj
+STM32F4xx: CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj
+STM32F4xx: CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
 STM32F4xx: CMakeFiles/STM32F4xx.dir/build.make
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking C executable STM32F4xx"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking C executable STM32F4xx"
 	"C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe" -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -O2 -g -TC:/Users/Ostunid/Desktop/STM32F4xx_Libs/linker/STM32.ld -Wl,--gc-sections,-Map=STM32F4xx.map -nostartfiles -nostdlib $(STM32F4xx_OBJECTS) $(STM32F4xx_EXTERNAL_OBJECTS) -o STM32F4xx
 	arm-none-eabi-size C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/STM32F4xx
 	arm-none-eabi-objcopy -O binary C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/STM32F4xx STM32F4xx.bin
