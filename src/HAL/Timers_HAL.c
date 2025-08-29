@@ -1,7 +1,5 @@
 #include "Timers_HAL.h"
 
-volatile uint32_t sys_tick_ms = 0;
-
 static inline void set_systick_timer(STK_CLK_SRC stk_source, uint32_t ms_interval, uint32_t hse_speed) {
     static const uint16_t AHBTable[16] = {
         1, 1, 1, 1, 1, 1, 1, 1,
@@ -69,8 +67,4 @@ static inline void disable_systick_timer(void) {
 
 static inline int read_count_flag(void) {
     return (STK->CTRL >> CTRL_COUNT_FLAG) & 1;
-}
-
-void SysTick_Handler(void) {
-    sys_tick_ms++;
 }

@@ -14,4 +14,3 @@ static inline void set_systick_timer(STK_CLK_SRC stk_source, uint32_t ms_interva
 static inline void enable_systick_timer(int enable_interrupt);
 static inline void disable_systick_timer(void);
 static inline int read_count_flag(void);
-void SysTick_Handler(void);
