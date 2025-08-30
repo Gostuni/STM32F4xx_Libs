@@ -4,13 +4,10 @@
 #include "Common/Utility.h"
 
 int main(void) {
-	sys_init();
-	enable_port_clock(PORT_A);
-	set_pin_mode(GPIO_PORT_A, PIN5, OUTPUT);
+	set_sysclock_source(SYSCLK_HSE, 8000);
+	systick_init();
 	
 	while(1) {
-		set_pin_output(GPIO_PORT_A, PIN5, HIGH);
-		blocking_delay(300);
-		set_pin_output(GPIO_PORT_A, PIN5, LOW);
+		error_task();
 	}
 }
