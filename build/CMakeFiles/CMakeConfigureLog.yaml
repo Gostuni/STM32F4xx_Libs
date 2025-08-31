@@ -2857,8 +2857,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69"
-      binary: "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69"
+      source: "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-ey7tqr"
+      binary: "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-ey7tqr"
     cmakeVariables:
       CMAKE_C_FLAGS: "-mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -O2 -g"
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -2867,13 +2867,13 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69'
+        Change Dir: 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-ey7tqr'
         
-        Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/Users/Ostunid/scoop/shims/make.exe -f Makefile cmTC_2cf37/fast
-        C:/Users/Ostunid/scoop/apps/avr-gcc/current/bin/make  -f CMakeFiles/cmTC_2cf37.dir/build.make CMakeFiles/cmTC_2cf37.dir/build
-        make[1]: Entering directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69'
-        Building C object CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj
-        "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe"   -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -O2 -g    -v -o CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj -c "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c"
+        Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/Users/Ostunid/scoop/shims/make.exe -f Makefile cmTC_cefa5/fast
+        C:/Users/Ostunid/scoop/apps/avr-gcc/current/bin/make  -f CMakeFiles/cmTC_cefa5.dir/build.make CMakeFiles/cmTC_cefa5.dir/build
+        make[1]: Entering directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-ey7tqr'
+        Building C object CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj
+        "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe"   -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -O2 -g    -v -o CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj -c "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c"
         Using built-in specs.
         COLLECT_GCC=C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe
         Target: arm-none-eabi
@@ -2881,8 +2881,8 @@ events:
         Thread model: single
         Supported LTO compression algorithms: zlib
         gcc version 14.3.1 20250623 (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_2cf37.dir/'
-         C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/arm-none-eabi/14.3.1/cc1.exe -quiet -v -imultilib thumb/v7e-m+fp/hard -iprefix C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/ -isysroot C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi -D__USES_INITFINI__ C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_2cf37.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlibarch=armv7e-m+fp -march=armv7e-m+fp -g -O2 -version -o C:\\Users\\Ostunid\\AppData\\Local\\Temp\\ccNdQ71D.s
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_cefa5.dir/'
+         C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/arm-none-eabi/14.3.1/cc1.exe -quiet -v -imultilib thumb/v7e-m+fp/hard -iprefix C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/ -isysroot C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi -D__USES_INITFINI__ C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_cefa5.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlibarch=armv7e-m+fp -march=armv7e-m+fp -g -O2 -version -o C:\\Users\\Ostunid\\AppData\\Local\\Temp\\cc8G4tVf.s
         GNU C17 (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) version 14.3.1 20250623 (arm-none-eabi)
         	compiled by GNU C version 10-win32 20220113, GMP version 6.2.1, MPFR version 3.1.6, MPC version 1.0.3, isl version isl-0.15-1-g835ea3a-GMP
         
@@ -2899,18 +2899,18 @@ events:
          C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include
         End of search list.
         Compiler executable checksum: b7d3e61a3c100ce920bcfa732511112e
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_2cf37.dir/'
-         C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/as.exe -v -march=armv7e-m+fp -mfloat-abi=hard -mfpu=fpv4-sp-d16 -meabi=5 -o CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj C:\\Users\\Ostunid\\AppData\\Local\\Temp\\ccNdQ71D.s
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_cefa5.dir/'
+         C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/as.exe -v -march=armv7e-m+fp -mfloat-abi=hard -mfpu=fpv4-sp-d16 -meabi=5 -o CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj C:\\Users\\Ostunid\\AppData\\Local\\Temp\\cc8G4tVf.s
         GNU assembler version 2.44.0 (arm-none-eabi) using BFD version (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 2.44.0.20250616
         COMPILER_PATH=C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/arm-none-eabi/14.3.1/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/
         LIBRARY_PATH=C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi/lib/thumb/v7e-m+fp/hard/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/;C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi/lib/
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.'
-        Linking C static library libcmTC_2cf37.a
-        "C:/Program Files/CMake/bin/cmake.exe" -P CMakeFiles/cmTC_2cf37.dir/cmake_clean_target.cmake
-        "C:/Program Files/CMake/bin/cmake.exe" -E cmake_link_script CMakeFiles/cmTC_2cf37.dir/link.txt --verbose=1
-        "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ar.exe" qc libcmTC_2cf37.a CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj
-        "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ranlib.exe" libcmTC_2cf37.a
-        make[1]: Leaving directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69'
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.'
+        Linking C static library libcmTC_cefa5.a
+        "C:/Program Files/CMake/bin/cmake.exe" -P CMakeFiles/cmTC_cefa5.dir/cmake_clean_target.cmake
+        "C:/Program Files/CMake/bin/cmake.exe" -E cmake_link_script CMakeFiles/cmTC_cefa5.dir/link.txt --verbose=1
+        "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ar.exe" qc libcmTC_cefa5.a CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj
+        "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ranlib.exe" libcmTC_cefa5.a
+        make[1]: Leaving directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-ey7tqr'
         
       exitCode: 0
   -
@@ -2943,13 +2943,13 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69']
+        ignore line: [Change Dir: 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-ey7tqr']
         ignore line: []
-        ignore line: [Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/Users/Ostunid/scoop/shims/make.exe -f Makefile cmTC_2cf37/fast]
-        ignore line: [C:/Users/Ostunid/scoop/apps/avr-gcc/current/bin/make  -f CMakeFiles/cmTC_2cf37.dir/build.make CMakeFiles/cmTC_2cf37.dir/build]
-        ignore line: [make[1]: Entering directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69']
-        ignore line: [Building C object CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj]
-        ignore line: ["C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe"   -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -O2 -g    -v -o CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj -c "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c"]
+        ignore line: [Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/Users/Ostunid/scoop/shims/make.exe -f Makefile cmTC_cefa5/fast]
+        ignore line: [C:/Users/Ostunid/scoop/apps/avr-gcc/current/bin/make  -f CMakeFiles/cmTC_cefa5.dir/build.make CMakeFiles/cmTC_cefa5.dir/build]
+        ignore line: [make[1]: Entering directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-ey7tqr']
+        ignore line: [Building C object CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj]
+        ignore line: ["C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe"   -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -O2 -g    -v -o CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj -c "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c"]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe]
         ignore line: [Target: arm-none-eabi]
@@ -2957,8 +2957,8 @@ events:
         ignore line: [Thread model: single]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 14.3.1 20250623 (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_2cf37.dir/']
-        ignore line: [ C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/arm-none-eabi/14.3.1/cc1.exe -quiet -v -imultilib thumb/v7e-m+fp/hard -iprefix C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/ -isysroot C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi -D__USES_INITFINI__ C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_2cf37.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlibarch=armv7e-m+fp -march=armv7e-m+fp -g -O2 -version -o C:\\Users\\Ostunid\\AppData\\Local\\Temp\\ccNdQ71D.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_cefa5.dir/']
+        ignore line: [ C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/arm-none-eabi/14.3.1/cc1.exe -quiet -v -imultilib thumb/v7e-m+fp/hard -iprefix C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/ -isysroot C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi -D__USES_INITFINI__ C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_cefa5.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlibarch=armv7e-m+fp -march=armv7e-m+fp -g -O2 -version -o C:\\Users\\Ostunid\\AppData\\Local\\Temp\\cc8G4tVf.s]
         ignore line: [GNU C17 (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) version 14.3.1 20250623 (arm-none-eabi)]
         ignore line: [	compiled by GNU C version 10-win32 20220113  GMP version 6.2.1  MPFR version 3.1.6  MPC version 1.0.3  isl version isl-0.15-1-g835ea3a-GMP]
         ignore line: []
@@ -2975,8 +2975,8 @@ events:
         ignore line: [ C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: b7d3e61a3c100ce920bcfa732511112e]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_2cf37.dir/']
-        ignore line: [ C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/as.exe -v -march=armv7e-m+fp -mfloat-abi=hard -mfpu=fpv4-sp-d16 -meabi=5 -o CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj C:\\Users\\Ostunid\\AppData\\Local\\Temp\\ccNdQ71D.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_cefa5.dir/']
+        ignore line: [ C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/as.exe -v -march=armv7e-m+fp -mfloat-abi=hard -mfpu=fpv4-sp-d16 -meabi=5 -o CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj C:\\Users\\Ostunid\\AppData\\Local\\Temp\\cc8G4tVf.s]
         ignore line: [GNU assembler version 2.44.0 (arm-none-eabi) using BFD version (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 2.44.0.20250616]
         ignore line: [COMPILER_PATH=C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/arm-none-eabi/14.3.1/]
         ignore line: [C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../libexec/gcc/]
@@ -2988,13 +2988,13 @@ events:
         ignore line: [C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/]
         ignore line: [C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/]
         ignore line: [C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/../arm-none-eabi/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C static library libcmTC_2cf37.a]
-        ignore line: ["C:/Program Files/CMake/bin/cmake.exe" -P CMakeFiles/cmTC_2cf37.dir/cmake_clean_target.cmake]
-        ignore line: ["C:/Program Files/CMake/bin/cmake.exe" -E cmake_link_script CMakeFiles/cmTC_2cf37.dir/link.txt --verbose=1]
-        ignore line: ["C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ar.exe" qc libcmTC_2cf37.a CMakeFiles/cmTC_2cf37.dir/CMakeCCompilerABI.c.obj]
-        ignore line: ["C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ranlib.exe" libcmTC_2cf37.a]
-        ignore line: [make[1]: Leaving directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-hfvx69']
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m4' '-mthumb' '-mfpu=fpv4-sp-d16' '-mfloat-abi=hard' '-O2' '-g' '-v' '-o' 'CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv7e-m+fp' '-march=armv7e-m+fp' '-dumpdir' 'CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C static library libcmTC_cefa5.a]
+        ignore line: ["C:/Program Files/CMake/bin/cmake.exe" -P CMakeFiles/cmTC_cefa5.dir/cmake_clean_target.cmake]
+        ignore line: ["C:/Program Files/CMake/bin/cmake.exe" -E cmake_link_script CMakeFiles/cmTC_cefa5.dir/link.txt --verbose=1]
+        ignore line: ["C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ar.exe" qc libcmTC_cefa5.a CMakeFiles/cmTC_cefa5.dir/CMakeCCompilerABI.c.obj]
+        ignore line: ["C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-ranlib.exe" libcmTC_cefa5.a]
+        ignore line: [make[1]: Leaving directory 'C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles/CMakeScratch/TryCompile-ey7tqr']
         ignore line: []
         ignore line: []
         implicit libs: []

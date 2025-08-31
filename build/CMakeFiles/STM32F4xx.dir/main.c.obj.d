@@ -11,8 +11,9 @@ CMakeFiles/STM32F4xx.dir/main.c.obj: \
  C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/sys/_intsup.h \
  C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/sys/_stdint.h \
  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_RCC_Registers.h \
- C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/RCC_HAL.h \
- C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_GPIO_Registers.h \
  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/GPIO_HAL.h \
- C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Common/Utility.h \
- C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Interrupts/Timer_Interrupts.h
+ C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_GPIO_Registers.h \
+ C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/RCC_HAL.h \
+ C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Common/Error_Protocols.h \
+ C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Interrupts/Timer_Interrupts.h \
+ C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Common/Utility.h

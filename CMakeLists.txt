@@ -12,6 +12,7 @@ add_executable(STM32F4xx
 	src/HAL/RCC_HAL.c
     src/HAL/Timers_HAL.c
     src/Interrupts/Timer_Interrupts.c
+	src/Common/Error_Protocols.c
 )
 
 target_include_directories(STM32F4xx PRIVATE

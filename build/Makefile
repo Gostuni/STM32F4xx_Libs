@@ -169,6 +169,30 @@ main.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/main.c.s
 .PHONY : main.c.s
 
+src/Common/Error_Protocols.obj: src/Common/Error_Protocols.c.obj
+.PHONY : src/Common/Error_Protocols.obj
+
+# target to build an object file
+src/Common/Error_Protocols.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/src/Common/Error_Protocols.c.obj
+.PHONY : src/Common/Error_Protocols.c.obj
+
+src/Common/Error_Protocols.i: src/Common/Error_Protocols.c.i
+.PHONY : src/Common/Error_Protocols.i
+
+# target to preprocess a source file
+src/Common/Error_Protocols.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/src/Common/Error_Protocols.c.i
+.PHONY : src/Common/Error_Protocols.c.i
+
+src/Common/Error_Protocols.s: src/Common/Error_Protocols.c.s
+.PHONY : src/Common/Error_Protocols.s
+
+# target to generate assembly for a file
+src/Common/Error_Protocols.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/src/Common/Error_Protocols.c.s
+.PHONY : src/Common/Error_Protocols.c.s
+
 src/HAL/RCC_HAL.obj: src/HAL/RCC_HAL.c.obj
 .PHONY : src/HAL/RCC_HAL.obj
 
@@ -255,6 +279,9 @@ help:
 	@echo "... main.obj"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... src/Common/Error_Protocols.obj"
+	@echo "... src/Common/Error_Protocols.i"
+	@echo "... src/Common/Error_Protocols.s"
 	@echo "... src/HAL/RCC_HAL.obj"
 	@echo "... src/HAL/RCC_HAL.i"
 	@echo "... src/HAL/RCC_HAL.s"

@@ -9,9 +9,28 @@ CMakeFiles/STM32F4xx.dir/main.c.obj: C:/Users/Ostunid/Desktop/STM32F4xx_Libs/mai
   C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/sys/_stdint.h \
   C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/sys/features.h \
   C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/lib/gcc/arm-none-eabi/14.3.1/include/stdint.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Common/Error_Protocols.h \
   C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Common/Utility.h \
   C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/GPIO_HAL.h \
   C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/RCC_HAL.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/Timers_HAL.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Interrupts/Timer_Interrupts.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_GPIO_Registers.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_RCC_Registers.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_Timers_Registers.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/System/System_Init.h
+
+CMakeFiles/STM32F4xx.dir/src/Common/Error_Protocols.c.obj: C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/Common/Error_Protocols.c \
+  C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/_newlib_version.h \
+  C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/machine/_default_types.h \
+  C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/stdint.h \
+  C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/sys/_intsup.h \
+  C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/sys/_stdint.h \
+  C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/sys/features.h \
+  C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/lib/gcc/arm-none-eabi/14.3.1/include/stdint.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Common/Error_Protocols.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Common/Utility.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/GPIO_HAL.h \
   C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/Timers_HAL.h \
   C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Interrupts/Timer_Interrupts.h \
   C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_GPIO_Registers.h \
@@ -27,9 +46,15 @@ CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj: C:/Users/Ostunid/Desktop/STM32F4
   C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/sys/_stdint.h \
   C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/sys/features.h \
   C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/lib/gcc/arm-none-eabi/14.3.1/include/stdint.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Common/Error_Protocols.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/GPIO_HAL.h \
   C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/RCC_HAL.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/Timers_HAL.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Interrupts/Timer_Interrupts.h \
   C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_GPIO_Registers.h \
-  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_RCC_Registers.h
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_RCC_Registers.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_Timers_Registers.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/System/System_Init.h
 
 CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj: C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/Timers_HAL.c \
   C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/_newlib_version.h \
@@ -39,9 +64,15 @@ CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj: C:/Users/Ostunid/Desktop/STM3
   C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/sys/_stdint.h \
   C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/sys/features.h \
   C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/lib/gcc/arm-none-eabi/14.3.1/include/stdint.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Common/Error_Protocols.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/GPIO_HAL.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/RCC_HAL.h \
   C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/Timers_HAL.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Interrupts/Timer_Interrupts.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_GPIO_Registers.h \
   C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_RCC_Registers.h \
-  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_Timers_Registers.h
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_Timers_Registers.h \
+  C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/System/System_Init.h
 
 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj: C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/Interrupts/Timer_Interrupts.c \
   C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/_newlib_version.h \
@@ -80,6 +111,8 @@ C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-
 
 C:/Program\ Files\ (x86)/Arm\ GNU\ Toolchain\ arm-none-eabi/14.3\ rel1/arm-none-eabi/include/sys/features.h:
 
+C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/Common/Error_Protocols.h:
+
 C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/GPIO_HAL.h:
 
 C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/HAL/RCC_HAL.h:
@@ -91,5 +124,7 @@ C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_RCC_Registers.h:
 C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/System/System_Init.h:
 
 C:/Users/Ostunid/Desktop/STM32F4xx_Libs/include/LL/STM32_Timers_Registers.h:
+
+C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/Common/Error_Protocols.c:
 
 C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/Timers_HAL.c:

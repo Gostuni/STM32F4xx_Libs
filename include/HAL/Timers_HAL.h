@@ -9,7 +9,7 @@ typedef enum {
 }STK_CLK_SRC;
 
 // Non-Inline
-void set_systick_timer(STK_CLK_SRC stk_source, uint32_t ms_interval, uint32_t hse_speed);
+void set_systick_timer(STK_CLK_SRC stk_source, uint32_t ms_interval);
 void enable_systick_timer(int enable_interrupt);
 void disable_systick_timer(void);
 

@@ -17,7 +17,7 @@ void set_systick_timer(STK_CLK_SRC stk_source, uint32_t ms_interval) {
 }
 
 void enable_systick_timer(int enable_interrupt) {
-    set_systick_timer(AHB, 1, 0);
+    set_systick_timer(AHB, 1);
 
     STK->CTRL |= (0x1 << CTRL_ENABLE);
 
