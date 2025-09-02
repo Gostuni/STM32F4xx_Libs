@@ -5,6 +5,7 @@
 // Base RCC memory address
 #define RCC_BASE_ADDRESS 0x40023800UL
 
+// RCC registers
 typedef struct {
     volatile uint32_t CR; // Offset: 0x00
     volatile uint32_t PLLCFGR; // Offset: 0x04
@@ -54,6 +55,7 @@ typedef struct {
     volatile uint32_t DCKCFGR; // Offset 0x8C
     volatile uint32_t CKGATENR; // Offset 0x90
     volatile uint32_t DCKCFGR2; // Offset 0x94
-} RCC_TypeDef;
+}RCC_Registers;
 
-#define RCC ( (RCC_TypeDef *) RCC_BASE_ADDRESS)
+// RCC object
+#define RCC ( (RCC_Registers *) RCC_BASE_ADDRESS)
