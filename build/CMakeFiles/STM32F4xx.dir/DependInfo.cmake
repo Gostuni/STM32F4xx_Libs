@@ -21,10 +21,19 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/main.c" "CMakeFiles/STM32F4xx.dir/main.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/main.c.obj.d"
-  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/Common/Error_Protocols.c" "CMakeFiles/STM32F4xx.dir/src/Common/Error_Protocols.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/Common/Error_Protocols.c.obj.d"
-  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/RCC_HAL.c" "CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/HAL/RCC_HAL.c.obj.d"
-  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/HAL/Timers_HAL.c" "CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/HAL/Timers_HAL.c.obj.d"
   "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/Interrupts/Timer_Interrupts.c" "CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/LL/System/GPIO_LL.c" "CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/LL/System/RCC_LL.c" "CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/LL/Timers/SYSTICK_LL.c" "CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/LL/USART/UART4_LL.c" "CMakeFiles/STM32F4xx.dir/src/LL/USART/UART4_LL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/LL/USART/UART4_LL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/LL/USART/UART5_LL.c" "CMakeFiles/STM32F4xx.dir/src/LL/USART/UART5_LL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/LL/USART/UART5_LL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/LL/USART/USART1_LL.c" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART1_LL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART1_LL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/LL/USART/USART2_LL.c" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/LL/USART/USART3_LL.c" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART3_LL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART3_LL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/LL/USART/USART6_LL.c" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART6_LL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART6_LL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/LL/USART/USART_Base_LL.c" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/LL/USART/USART_LL.c" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_LL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_LL.c.obj.d"
+  "C:/Users/Ostunid/Desktop/STM32F4xx_Libs/src/LL/USART/USART_Old_LL.c" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Old_LL.c.obj" "gcc" "CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Old_LL.c.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

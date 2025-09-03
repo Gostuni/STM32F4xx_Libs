@@ -1,4 +1,4 @@
-#include "LL/USART/USART5_LL.h"
+#include "LL/USART/UART5_LL.h"
 
 const USART_Pin_TypeDef UART5_TX_MAP[] = {
     [UART5_TX_PC12] = {GPIO_PORT_C, PIN12, AF8},
@@ -12,5 +12,5 @@ const USART_Pin_TypeDef UART5_RX_MAP[] = {
 
 void set_uart5_pins(UART5_TX_Pin tx_pin, UART5_RX_Pin rx_pin) {
     set_usart_tx_pin(UART5, UART5_TX_MAP[tx_pin]);
-    set_usart_rx_pin(UART5, UART5_RX_MAP[rx_pin])
+    set_usart_rx_pin(UART5, UART5_RX_MAP[rx_pin]);
 }

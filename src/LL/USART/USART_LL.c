@@ -1,4 +1,4 @@
-#include "LL/USART/USART_HAL.h"
+/* #include "LL/USART/USART_HAL.h"
 
 USART_PIN_AF USART1_TX_MAP[] = {
     [USART1_TX_PA9] = {GPIO_PORT_A, PIN9, AF7},
@@ -109,4 +109,4 @@ void set_baud_rate(USART_TypeDef *usart, uint32_t rate) {
 
     usart->BRR &= ~0xFFFF;
     usart->BRR |= (mantissa << MANTISSA_BITS) | (fraction);
-}
+} */

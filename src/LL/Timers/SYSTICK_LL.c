@@ -13,7 +13,7 @@ void set_systick_source(STK_CLK_SOURCE stk_source) {
     STK->CTRL |= (ctrl_register & (0x1U << CTRL_ENABLE));
 }
 
-void set_systick_timer(STK_CLK_SRC stk_source, uint32_t ms_interval) {
+void set_systick_interval(uint32_t ms_interval) {
     uint32_t ctrl_register = STK->CTRL;
     disable_systick_timer();
 

@@ -1,5 +1,6 @@
 #pragma once
 
+#include <stddef.h>
 #include "Registers/System/RCC_Registers.h"
 #include "Registers/System/GPIO_Registers.h"
 #include "Common/Error_Protocols.h"
@@ -14,7 +15,7 @@
 #define CLK_STATUS_BIT 2U
 #define PLL_N_BIT 6U
 #define PLL_P_BIT 16U
-#define CLK_TIMEOUT 0
+#define CLK_TIMEDOUT 0
 #define CLK_OK 1
 
 /* ******** Enum and Struct TypeDefs ******** */
@@ -53,7 +54,7 @@ typedef struct {
 
 typedef struct {
     GPIO_Registers *registers;
-    GPIO_PORT_Bits bit_shift;
+    GPIO_Port_Bits bit_shift;
 }GPIO_Shift_Map;
 
 /* ****************************************** */
@@ -62,7 +63,7 @@ typedef struct {
 
 extern const GPIO_Shift_Map gpio_shift_map[];
 
-extern const uint16_t HPRE_Table[];;
+extern const uint16_t HPRE_Table[];
 
 extern System_Clock_Config sysclk_config;
 
@@ -77,7 +78,7 @@ void update_pll_sysclk(uint32_t input_freq);
 void enable_port_clock(GPIO_Registers *registers);
 void disable_port_clock(GPIO_Registers *registers);
 void set_hpre(HPRE_Registers hpre_register);
-static GPIO_PORT_Bits gpio_registers_to_bit(GPIO_Registers *gpio_registers);
+GPIO_Port_Bits gpio_registers_to_bit(GPIO_Registers *gpio_registers);
 
 // Inline
 static inline uint32_t get_sysclk_freq(void) {

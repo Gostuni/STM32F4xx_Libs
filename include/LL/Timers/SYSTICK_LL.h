@@ -14,7 +14,7 @@
 typedef enum {
     AHB_BY_EIGHT = 0,
     AHB
-}STK_CLK_SRC;
+}STK_CLK_SOURCE;
 
 /* ****************************************** */
 

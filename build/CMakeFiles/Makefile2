@@ -85,12 +85,12 @@ clean: CMakeFiles/STM32F4xx.dir/clean
 CMakeFiles/STM32F4xx.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8 "Built target STM32F4xx"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17 "Built target STM32F4xx"
 .PHONY : CMakeFiles/STM32F4xx.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/STM32F4xx.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles 8
+	$(CMAKE_COMMAND) -E cmake_progress_start C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles 17
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/STM32F4xx.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles 0
 .PHONY : CMakeFiles/STM32F4xx.dir/rule
@@ -102,7 +102,7 @@ STM32F4xx: CMakeFiles/STM32F4xx.dir/rule
 # codegen rule for target.
 CMakeFiles/STM32F4xx.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/STM32F4xx.dir/build.make CMakeFiles/STM32F4xx.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8 "Finished codegen for target STM32F4xx"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:/Users/Ostunid/Desktop/STM32F4xx_Libs/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17 "Finished codegen for target STM32F4xx"
 .PHONY : CMakeFiles/STM32F4xx.dir/codegen
 
 # clean rule for target.

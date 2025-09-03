@@ -79,9 +79,10 @@ void enable_usart_clock(USART_Registers *usart_registers);
 void set_usart_baud_rate(USART_Registers *usart_registers, uint32_t baud_rate);
 void set_usart_tx_pin(USART_Registers *usart_registers, USART_Pin_TypeDef pin_typedef);
 void set_usart_rx_pin(USART_Registers *usart_registers, USART_Pin_TypeDef pin_typedef);
+void usart_blocking_write(USART_Registers *usart_registers, uint8_t data);
 
 // Inline
-static inline void restore_usart_enable(USART_Registers *usart_registers) {
+static inline void restore_usart_enable(USART_Registers *usart_registers, uint32_t usart_cr1_register) {
     usart_registers->CR1 = (usart_registers->CR1 & ~(0x1U << USART_ENABLE_BIT)) | (usart_cr1_register & (0x1U << USART_ENABLE_BIT));
 }
 

@@ -1,10 +1,13 @@
-#include "LL/USART/USART2_LL.h"
 #include "LL/System/RCC_LL.h"
+#include "LL/System/GPIO_LL.h"
+#include "LL/Timers/SYSTICK_LL.h"
+#include "LL/USART/USART2_LL.h"
+#include "Common/Utility.h"
 
 int main(void) {
-	set_sysclock_source(SYSCLK_HSI, 16000000);
+	set_sysclock_source(SYSCLK_HSI, 16000000UL);
 	enable_usart_clock(USART2);
-	set_usart2_pins(USART2_TX_PA2, USART_RX_PA3);
+	set_usart2_pins(USART2_TX_PA2, USART2_RX_PA3);
 	set_usart_baud_rate(USART2, 115200);
 	set_usart_word(USART2, EIGHT_BITS);
 	disable_usart_parity(USART2);
@@ -15,6 +18,9 @@ int main(void) {
 	enable_usart(USART2);
 	
 	while(1) {
-		
+		usart_blocking_write(USART2, 'A');
+		blocking_delay(1000);
 	}
+	
+	return 0;
 }

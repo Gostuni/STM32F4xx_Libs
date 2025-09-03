@@ -5,14 +5,14 @@ MEMORY
 	RAM (rwx)  : ORIGIN = 0x20000000, LENGTH = 128K
 }
 
-REGION_ALIAS("ISR_REGION", FLASH);
-REGION_ALIAS("TEXT_REGION", FLASH);
-REGION_ALIAS("DATA_REGION", RAM);
-REGION_ALIAS("BSS_REGION", RAM);
+REGION_ALIAS("ISR_REGION", FLASH)
+REGION_ALIAS("TEXT_REGION", FLASH)
+REGION_ALIAS("DATA_REGION", RAM)
+REGION_ALIAS("BSS_REGION", RAM)
 
 ENTRY(Reset_Handler)
 
-/* Define the top of the stack */
+/* Define top of stack */
 _estack = ORIGIN(RAM) + LENGTH(RAM);
 
 /* Define mem sections */
@@ -23,17 +23,21 @@ SECTIONS
 		KEEP(*(.isr_vector))
 	} > ISR_REGION
 	
+	.text.startup :
+	{
+		KEEP(*(.init))
+		KEEP(*(.fini))
+		KEEP(*(.text.startup))
+	} > TEXT_REGION
+	
 	.text :
 	{
 		*(.text)
 		*(.rodata*)
-		
-		/* Defined by c compiler toolchain */
-		KEEP(*(.init)) 
-		KEEP(*(.fini))
 	} > TEXT_REGION
 	
-	_sidata = LOADADDR(.data);
+	_sidata = ADDR(.text) + SIZEOF(.text) + SIZEOF(.text.startup);
+	
 	.data : AT(_sidata)
 	{
 		_sdata = .;

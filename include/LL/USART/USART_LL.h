@@ -1,4 +1,4 @@
-#pragma once
+/* #pragma once
 
 #include "LL/STM32_USART_Registers.h"
 #include "LL/STM32_RCC_Registers.h"
@@ -199,4 +199,4 @@ static inline void set_uart5_pins(UART5_TX_PIN tx_pin, UART5_RX_PIN rx_pin) {
 static inline void set_usart6_pins(USART6_TX_PIN tx_pin, USART6_RX_PIN rx_pin) {
     set_usart_tx_pin(USART6, USART6_TX_MAP[tx_pin]);
     set_usart_rx_pin(USART6, USART6_RX_MAP[rx_pin]);
-}
+} */

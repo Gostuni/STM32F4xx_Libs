@@ -1,4 +1,4 @@
-#include "System/System_Init.h"
+/* #include "System/System_Init.h"
 
 void usart_init(USART_TypeDef *usart, USART_PIN_AF tx, USART_PIN_AF rx) {
     enable_usart_clock(usart);
@@ -20,4 +20,4 @@ void usart_init(USART_TypeDef *usart, USART_PIN_AF tx, USART_PIN_AF rx) {
     enable_usart_cts(usart, RTS_CTS_DISABLED);
     set_smpl_mode(usart, BY_SIXTEEN);
     enable_tx_rx(usart, BOTH_ENABLED);
-}
+} */

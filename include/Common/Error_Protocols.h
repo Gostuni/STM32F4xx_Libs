@@ -1,7 +1,7 @@
-#pragma once
+/* #pragma once
 
 #include "LL/System/GPIO_LL.h"
-#include "System/System_Init.h"
+#include "HAL/System_Init.h"
 #include "Interrupts/Timer_Interrupts.h"
 
 typedef enum {
@@ -33,4 +33,4 @@ static const Blink_Pattern error_patterns[] = {
 };
 static Blink_State current_state = {0};
 
-void error_task(void);
+void error_task(void); */
