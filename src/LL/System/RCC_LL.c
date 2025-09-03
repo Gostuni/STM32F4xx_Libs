@@ -1,4 +1,4 @@
-#include "HAL/System/RCC_HAL.h"
+#include "LL/System/RCC_LL.h"
 
 /* **** Constant and Variable Definitions *****/
 

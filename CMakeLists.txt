@@ -9,8 +9,8 @@ add_executable(STM32F4xx
     main.c
 	asm/vector_table.s
     asm/startup.s
-	src/HAL/RCC_HAL.c
-    src/HAL/Timers_HAL.c
+	src/LL/System/RCC_HAL.c
+    src/LL/Timers/SYSTICK_LL.c
     src/Interrupts/Timer_Interrupts.c
 	src/Common/Error_Protocols.c
 )

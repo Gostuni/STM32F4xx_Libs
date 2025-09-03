@@ -1,5 +1,5 @@
-#include "HAL/Timers/SYSTICK_Hal.h"
-#include "HAL/System/RCC_HAL.h"
+#include "LL/Timers/SYSTICK_LL.h"
+#include "LL/System/RCC_LL.h"
 
 /* *************** Functions *************** */
 

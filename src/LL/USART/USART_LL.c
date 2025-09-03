@@ -1,4 +1,4 @@
-#include "HAL/USART/USART_HAL.h"
+#include "LL/USART/USART_HAL.h"
 
 USART_PIN_AF USART1_TX_MAP[] = {
     [USART1_TX_PA9] = {GPIO_PORT_A, PIN9, AF7},

@@ -58,11 +58,11 @@ typedef struct {
 
 /* ****************************************** */
 
-/* ****** Driver Constans and Variables *******/
+/* ****** Constans and Variables *******/
 
-static const GPIO_Shift_Map gpio_shift_map[];
+extern const GPIO_Shift_Map gpio_shift_map[];
 
-static const uint16_t HPRE_Table[];;
+extern const uint16_t HPRE_Table[];;
 
 extern System_Clock_Config sysclk_config;
 

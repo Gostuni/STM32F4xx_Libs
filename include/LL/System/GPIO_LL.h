@@ -28,27 +28,27 @@ typedef enum {
     AF4, AF5, AF6, AF7,
     AF8, AF9, AF10, AF11,
     AF12, AF13, AF14, AF15
-}AF_MODE;
+}AF_Mode;
 
 typedef enum {
     NONE = 0x0,
     PULL_UP,
     PULL_DOWN
-}PUPD_VALUE;
+}PUPD_Value;
 
 typedef enum {
     LOW = 0x0,
     MEDIUM,
     FAST,
     HIGH
-}SPEED_VALUE;
+}Speed_Value;
 
 /* ****************************************** */
 
 /* *************** Functions *************** */
 
 // Non-Inline
-void set_pin_af(GPIO_Registers *gpio_registers, Port_Pin port_pin, AF_MODE af_mode);
+void set_pin_af(GPIO_Registers *gpio_registers, Port_Pin port_pin, AF_Mode af_mode);
 
 // Inline
 static inline void set_pin_mode(GPIO_Registers *gpio_registers, Port_Pin port_pin, Pin_Mode pin_mode) {
@@ -59,12 +59,12 @@ static inline void set_pin_output(GPIO_Registers *gpio_registers, Port_Pin port_
     gpio_registers->ODR ^= (((unsigned)output_value) << ((unsigned)pinNum));
 }
 
-static inline void set_pin_pupd(GPIO_Registers *gpio_registers, Port_Pin port_pin, PUPD_VALUE pupd_value) {
+static inline void set_pin_pupd(GPIO_Registers *gpio_registers, Port_Pin port_pin, PUPD_Value pupd_value) {
     gpio_registers->PUPDR &= ~(0x3U << (2U * port_pin));
     gpio_registers->PUPDR |= (((unsigned)pupd_value) << (2U * port_pin));
 }
 
-static inline void set_pin_speed(GPIO_Registers *gpio_registers, Port_Pin port_pin, SPEED_VALUE speed_value) {
+static inline void set_pin_speed(GPIO_Registers *gpio_registers, Port_Pin port_pin, Speed_Value speed_value) {
     gpio_registers->OSPEEDR &= ~(0x3U << (2U * pinNum));
     gpio_registers->OSPEEDR |= (((unsigned)speed_value) << (2U * pinNum));
 }
