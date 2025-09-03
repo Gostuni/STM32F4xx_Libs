@@ -1,6 +1,6 @@
 #pragma once
 
-#include "HAL/GPIO_HAL.h"
+#include "LL/System/GPIO_LL.h"
 #include "System/System_Init.h"
 #include "Interrupts/Timer_Interrupts.h"
 
