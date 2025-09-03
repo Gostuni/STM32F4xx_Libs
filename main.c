@@ -6,7 +6,7 @@
 
 int main(void) {
 	set_sysclock_source(SYSCLK_HSI, 16000000UL);
-	enable_usart_clock(USART2);
+ 	enable_usart_clock(USART2);
 	set_usart2_pins(USART2_TX_PA2, USART2_RX_PA3);
 	set_usart_baud_rate(USART2, 115200);
 	set_usart_word(USART2, EIGHT_BITS);
@@ -17,8 +17,17 @@ int main(void) {
 	enable_usart_rx(USART2);
 	enable_usart(USART2);
 	
+	set_systick_source(AHB);
+	set_systick_interval(1);
+	enable_systick_interrupt();
+	enable_systick_timer();
+	
 	while(1) {
-		usart_blocking_write(USART2, 'A');
+ 		usart_blocking_write(USART2, 'A');
+		blocking_delay(1000);
+		usart_blocking_write(USART2, 'S');
+		blocking_delay(1000);
+		usart_blocking_write(USART2, 'S');
 		blocking_delay(1000);
 	}
 	

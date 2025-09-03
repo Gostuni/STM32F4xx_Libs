@@ -45,7 +45,7 @@ void set_usart_baud_rate(USART_Registers *usart_registers, uint32_t baud_rate) {
     pclk_freq = get_hclk_freq() / apb_pre_div;
 
     //usart_div = (pclk_freq + (baud_rate / 2U)) / (baud_rate * (8U * (2U - smpl_mode)));
-	usart_div = (pclk_freq * 16U + baud_rate / 2U) / baud_rate;
+	usart_div = (pclk_freq + baud_rate / 2U) / baud_rate;
 	
     if(smpl_mode) {
         mantissa = usart_div / 8U;

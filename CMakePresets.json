@@ -12,7 +12,15 @@
             "cacheVariables": {
                 "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/arm-none-eabi-gcc.cmake"
             }
-        }
+        },
+		{
+			"name": "STM32F4xx_Ninja",
+			"generator": "Ninja",
+			"binaryDir": "build",
+			"cacheVariables": {
+                "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/arm-none-eabi-gcc.cmake"
+            }
+		}
     ],
 	"buildPresets": [
 		{

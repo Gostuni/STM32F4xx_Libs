@@ -12,23 +12,8 @@ Discarded input sections
  .bss           0x00000000        0x0 CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
  .data          0x00000000        0x0 CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
  .bss           0x00000000        0x0 CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
- .text          0x00000000       0xdc CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
  .data          0x00000000        0x0 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
  .bss           0x00000000        0x0 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
- .debug_info    0x00000000      0x2b4 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
- .debug_abbrev  0x00000000      0x165 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
- .debug_loclists
-                0x00000000       0x52 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
- .debug_aranges
-                0x00000000       0x20 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
- .debug_rnglists
-                0x00000000       0x33 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
- .debug_line    0x00000000      0x3c1 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
- .debug_str     0x00000000      0x2e7 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
- .comment       0x00000000       0x47 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
- .debug_frame   0x00000000       0x68 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
- .ARM.attributes
-                0x00000000       0x34 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
  .data          0x00000000        0x0 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
  .text          0x00000000       0x30 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART4_LL.c.obj
  .data          0x00000000        0x0 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART4_LL.c.obj
@@ -40,7 +25,7 @@ Discarded input sections
                 0x00000000       0x43 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART4_LL.c.obj
  .debug_aranges
                 0x00000000       0x20 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART4_LL.c.obj
- .debug_line    0x00000000      0x2c0 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART4_LL.c.obj
+ .debug_line    0x00000000      0x282 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART4_LL.c.obj
  .debug_str     0x00000000      0x36b CMakeFiles/STM32F4xx.dir/src/LL/USART/UART4_LL.c.obj
  .comment       0x00000000       0x47 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART4_LL.c.obj
  .debug_frame   0x00000000       0x34 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART4_LL.c.obj
@@ -56,7 +41,7 @@ Discarded input sections
                 0x00000000       0x43 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART5_LL.c.obj
  .debug_aranges
                 0x00000000       0x20 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART5_LL.c.obj
- .debug_line    0x00000000      0x2c0 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART5_LL.c.obj
+ .debug_line    0x00000000      0x282 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART5_LL.c.obj
  .debug_str     0x00000000      0x36a CMakeFiles/STM32F4xx.dir/src/LL/USART/UART5_LL.c.obj
  .comment       0x00000000       0x47 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART5_LL.c.obj
  .debug_frame   0x00000000       0x34 CMakeFiles/STM32F4xx.dir/src/LL/USART/UART5_LL.c.obj
@@ -72,7 +57,7 @@ Discarded input sections
                 0x00000000       0x43 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART1_LL.c.obj
  .debug_aranges
                 0x00000000       0x20 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART1_LL.c.obj
- .debug_line    0x00000000      0x2c2 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART1_LL.c.obj
+ .debug_line    0x00000000      0x284 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART1_LL.c.obj
  .debug_str     0x00000000      0x374 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART1_LL.c.obj
  .comment       0x00000000       0x47 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART1_LL.c.obj
  .debug_frame   0x00000000       0x34 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART1_LL.c.obj
@@ -90,7 +75,7 @@ Discarded input sections
                 0x00000000       0x43 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART3_LL.c.obj
  .debug_aranges
                 0x00000000       0x20 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART3_LL.c.obj
- .debug_line    0x00000000      0x2c1 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART3_LL.c.obj
+ .debug_line    0x00000000      0x283 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART3_LL.c.obj
  .debug_str     0x00000000      0x377 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART3_LL.c.obj
  .comment       0x00000000       0x47 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART3_LL.c.obj
  .debug_frame   0x00000000       0x34 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART3_LL.c.obj
@@ -106,7 +91,7 @@ Discarded input sections
                 0x00000000       0x43 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART6_LL.c.obj
  .debug_aranges
                 0x00000000       0x20 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART6_LL.c.obj
- .debug_line    0x00000000      0x2c2 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART6_LL.c.obj
+ .debug_line    0x00000000      0x284 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART6_LL.c.obj
  .debug_str     0x00000000      0x374 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART6_LL.c.obj
  .comment       0x00000000       0x47 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART6_LL.c.obj
  .debug_frame   0x00000000       0x34 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART6_LL.c.obj
@@ -411,77 +396,82 @@ LOAD CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Old_LL.c.obj
                 0x08000412                IRQ43_Handler
                 0x08000412                IRQ214_Handler
 
-.text.startup   0x08000414       0x7c
+.text.startup   0x08000414       0xc0
  *(.init)
  *(.fini)
  *(.text.startup)
- .text.startup  0x08000414       0x7c CMakeFiles/STM32F4xx.dir/main.c.obj
+ .text.startup  0x08000414       0xc0 CMakeFiles/STM32F4xx.dir/main.c.obj
                 0x08000414                main
 
-.text           0x08000490      0x530
+.text           0x080004d4      0x60c
  *(.text)
- .text          0x08000490       0x48 CMakeFiles/STM32F4xx.dir/asm/startup.s.obj
-                0x08000490                Reset_Handler
- .text          0x080004d8      0x23c CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
-                0x080004d8                enable_clock
-                0x08000510                set_sysclock_source
-                0x080005ec                update_pll_sysclk
-                0x08000620                enable_port_clock
-                0x08000664                disable_port_clock
-                0x080006ac                set_hpre
-                0x080006e0                gpio_registers_to_bit
- .text          0x08000714       0x2c CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
-                0x08000714                set_pin_af
- .text          0x08000740       0x10 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
-                0x08000740                SysTick_Handler
- .text          0x08000750       0x30 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
-                0x08000750                set_usart2_pins
- .text          0x08000780      0x1b8 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
-                0x08000780                enable_usart_clock
-                0x080007f4                set_usart_baud_rate
-                0x0800087c                set_usart_tx_pin
-                0x080008cc                set_usart_rx_pin
-                0x0800092c                usart_blocking_write
+ .text          0x080004d4       0x48 CMakeFiles/STM32F4xx.dir/asm/startup.s.obj
+                0x080004d4                Reset_Handler
+ .text          0x0800051c      0x23c CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
+                0x0800051c                enable_clock
+                0x08000554                set_sysclock_source
+                0x08000630                update_pll_sysclk
+                0x08000664                enable_port_clock
+                0x080006a8                disable_port_clock
+                0x080006f0                set_hpre
+                0x08000724                gpio_registers_to_bit
+ .text          0x08000758       0x2c CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
+                0x08000758                set_pin_af
+ .text          0x08000784       0xdc CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
+                0x08000784                set_systick_source
+                0x080007b8                set_systick_interval
+                0x08000810                enable_systick_interrupt
+                0x08000838                disable_systick_interrupt
+ .text          0x08000860       0x10 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
+                0x08000860                SysTick_Handler
+ .text          0x08000870       0x30 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+                0x08000870                set_usart2_pins
+ .text          0x080008a0      0x1b8 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
+                0x080008a0                enable_usart_clock
+                0x08000914                set_usart_baud_rate
+                0x0800099c                set_usart_tx_pin
+                0x080009ec                set_usart_rx_pin
+                0x08000a4c                usart_blocking_write
  *(.rodata*)
- .rodata        0x08000938       0x60 CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
-                0x08000938                HPRE_Table
-                0x08000958                gpio_shift_map
- .rodata        0x08000998       0x20 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
-                0x08000998                USART2_TX_MAP
-                0x080009a8                USART2_RX_MAP
- .rodata        0x080009b8        0x8 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
-                0x080009b8                APB_Pre_Table
-                0x08000a3c                        _sidata = ((ADDR (.text) + SIZEOF (.text)) + SIZEOF (.text.startup))
+ .rodata        0x08000a58       0x60 CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
+                0x08000a58                HPRE_Table
+                0x08000a78                gpio_shift_map
+ .rodata        0x08000ab8       0x20 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+                0x08000ab8                USART2_TX_MAP
+                0x08000ac8                USART2_RX_MAP
+ .rodata        0x08000ad8        0x8 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
+                0x08000ad8                APB_Pre_Table
+                0x08000ba0                        _sidata = ((ADDR (.text) + SIZEOF (.text)) + SIZEOF (.text.startup))
 
-.glue_7         0x080009c0        0x0
- .glue_7        0x080009c0        0x0 linker stubs
+.glue_7         0x08000ae0        0x0
+ .glue_7        0x08000ae0        0x0 linker stubs
 
-.glue_7t        0x080009c0        0x0
- .glue_7t       0x080009c0        0x0 linker stubs
+.glue_7t        0x08000ae0        0x0
+ .glue_7t       0x08000ae0        0x0 linker stubs
 
-.vfp11_veneer   0x080009c0        0x0
- .vfp11_veneer  0x080009c0        0x0 linker stubs
+.vfp11_veneer   0x08000ae0        0x0
+ .vfp11_veneer  0x08000ae0        0x0 linker stubs
 
-.v4_bx          0x080009c0        0x0
- .v4_bx         0x080009c0        0x0 linker stubs
+.v4_bx          0x08000ae0        0x0
+ .v4_bx         0x08000ae0        0x0 linker stubs
 
-.iplt           0x080009c0        0x0
- .iplt          0x080009c0        0x0 CMakeFiles/STM32F4xx.dir/main.c.obj
+.iplt           0x08000ae0        0x0
+ .iplt          0x08000ae0        0x0 CMakeFiles/STM32F4xx.dir/main.c.obj
 
-.rel.dyn        0x080009c0        0x0
- .rel.iplt      0x080009c0        0x0 CMakeFiles/STM32F4xx.dir/main.c.obj
+.rel.dyn        0x08000ae0        0x0
+ .rel.iplt      0x08000ae0        0x0 CMakeFiles/STM32F4xx.dir/main.c.obj
 
-.data           0x20000000        0xc load address 0x08000a3c
+.data           0x20000000        0xc load address 0x08000ba0
                 0x20000000                        _sdata = .
  *(.data*)
  .data          0x20000000        0xc CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
                 0x20000000                sysclk_config
                 0x2000000c                        _edata = .
 
-.igot.plt       0x2000000c        0x0 load address 0x08000a48
+.igot.plt       0x2000000c        0x0 load address 0x08000bac
  .igot.plt      0x2000000c        0x0 CMakeFiles/STM32F4xx.dir/main.c.obj
 
-.bss            0x2000000c        0x4 load address 0x08000a48
+.bss            0x2000000c        0x4 load address 0x08000bac
                 0x2000000c                        _sbss = .
  *(.bss*)
  .bss           0x2000000c        0x4 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
@@ -491,36 +481,40 @@ LOAD CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Old_LL.c.obj
 OUTPUT(STM32F4xx elf32-littlearm)
 LOAD linker stubs
 
-.debug_info     0x00000000     0x1fa8
- .debug_info    0x00000000      0x561 CMakeFiles/STM32F4xx.dir/main.c.obj
- .debug_info    0x00000561      0x811 CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
- .debug_info    0x00000d72      0x25f CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
- .debug_info    0x00000fd1       0xb6 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
- .debug_info    0x00001087      0x436 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
- .debug_info    0x000014bd      0xaeb CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
+.debug_info     0x00000000     0x23dd
+ .debug_info    0x00000000      0x6e2 CMakeFiles/STM32F4xx.dir/main.c.obj
+ .debug_info    0x000006e2      0x811 CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
+ .debug_info    0x00000ef3      0x25f CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
+ .debug_info    0x00001152      0x2b4 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
+ .debug_info    0x00001406       0xb6 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
+ .debug_info    0x000014bc      0x436 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+ .debug_info    0x000018f2      0xaeb CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
 
-.debug_abbrev   0x00000000      0x8ee
- .debug_abbrev  0x00000000      0x19d CMakeFiles/STM32F4xx.dir/main.c.obj
- .debug_abbrev  0x0000019d      0x22d CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
- .debug_abbrev  0x000003ca       0xfd CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
- .debug_abbrev  0x000004c7       0x7b CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
- .debug_abbrev  0x00000542      0x168 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
- .debug_abbrev  0x000006aa      0x244 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
+.debug_abbrev   0x00000000      0xa86
+ .debug_abbrev  0x00000000      0x1d0 CMakeFiles/STM32F4xx.dir/main.c.obj
+ .debug_abbrev  0x000001d0      0x22d CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
+ .debug_abbrev  0x000003fd       0xfd CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
+ .debug_abbrev  0x000004fa      0x165 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
+ .debug_abbrev  0x0000065f       0x7b CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
+ .debug_abbrev  0x000006da      0x168 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+ .debug_abbrev  0x00000842      0x244 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
 
 .debug_loclists
-                0x00000000      0x597
+                0x00000000      0x61b
  .debug_loclists
-                0x00000000       0xab CMakeFiles/STM32F4xx.dir/main.c.obj
+                0x00000000       0xdd CMakeFiles/STM32F4xx.dir/main.c.obj
  .debug_loclists
-                0x000000ab      0x1fa CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
+                0x000000dd      0x1fa CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
  .debug_loclists
-                0x000002a5       0x7c CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
+                0x000002d7       0x7c CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
  .debug_loclists
-                0x00000321       0x43 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+                0x00000353       0x52 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
  .debug_loclists
-                0x00000364      0x233 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
+                0x000003a5       0x43 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+ .debug_loclists
+                0x000003e8      0x233 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
 
-.debug_aranges  0x00000000       0xc0
+.debug_aranges  0x00000000       0xe0
  .debug_aranges
                 0x00000000       0x20 CMakeFiles/STM32F4xx.dir/main.c.obj
  .debug_aranges
@@ -528,43 +522,50 @@ LOAD linker stubs
  .debug_aranges
                 0x00000040       0x20 CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
  .debug_aranges
-                0x00000060       0x20 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
+                0x00000060       0x20 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
  .debug_aranges
-                0x00000080       0x20 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+                0x00000080       0x20 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
  .debug_aranges
-                0x000000a0       0x20 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
+                0x000000a0       0x20 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+ .debug_aranges
+                0x000000c0       0x20 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
 
 .debug_rnglists
-                0x00000000       0xec
+                0x00000000      0x11b
  .debug_rnglists
-                0x00000000       0x13 CMakeFiles/STM32F4xx.dir/main.c.obj
+                0x00000000       0x14 CMakeFiles/STM32F4xx.dir/main.c.obj
  .debug_rnglists
-                0x00000013       0x8c CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
+                0x00000014       0x8c CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
  .debug_rnglists
-                0x0000009f       0x4d CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
+                0x000000a0       0x33 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
+ .debug_rnglists
+                0x000000d3       0x48 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
 
-.debug_line     0x00000000     0x15f7
- .debug_line    0x00000000      0x3d4 CMakeFiles/STM32F4xx.dir/main.c.obj
- .debug_line    0x000003d4      0x61e CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
- .debug_line    0x000009f2      0x226 CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
- .debug_line    0x00000c18      0x1af CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
- .debug_line    0x00000dc7      0x2c2 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
- .debug_line    0x00001089      0x56e CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
+.debug_line     0x00000000     0x190f
+ .debug_line    0x00000000      0x4cc CMakeFiles/STM32F4xx.dir/main.c.obj
+ .debug_line    0x000004cc      0x5c1 CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
+ .debug_line    0x00000a8d      0x1e8 CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
+ .debug_line    0x00000c75      0x383 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
+ .debug_line    0x00000ff8      0x171 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
+ .debug_line    0x00001169      0x284 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+ .debug_line    0x000013ed      0x522 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
 
-.debug_str      0x00000000      0xa75
- .debug_str     0x00000000      0xa75 CMakeFiles/STM32F4xx.dir/main.c.obj
-                                0x3bb (size before relaxing)
- .debug_str     0x00000a75      0x568 CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
- .debug_str     0x00000a75      0x275 CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
- .debug_str     0x00000a75      0x1a4 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
- .debug_str     0x00000a75      0x373 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
- .debug_str     0x00000a75      0x678 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
+.debug_str      0x00000000      0xb9f
+ .debug_str     0x00000000      0xb9f CMakeFiles/STM32F4xx.dir/main.c.obj
+                                0x44b (size before relaxing)
+ .debug_str     0x00000b9f      0x568 CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
+ .debug_str     0x00000b9f      0x275 CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
+ .debug_str     0x00000b9f      0x2e7 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
+ .debug_str     0x00000b9f      0x1a4 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
+ .debug_str     0x00000b9f      0x373 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+ .debug_str     0x00000b9f      0x678 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
 
 .comment        0x00000000       0x46
  .comment       0x00000000       0x46 CMakeFiles/STM32F4xx.dir/main.c.obj
                                  0x47 (size before relaxing)
  .comment       0x00000046       0x47 CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
  .comment       0x00000046       0x47 CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
+ .comment       0x00000046       0x47 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
  .comment       0x00000046       0x47 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
  .comment       0x00000046       0x47 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
  .comment       0x00000046       0x47 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
@@ -582,16 +583,19 @@ LOAD linker stubs
  .ARM.attributes
                 0x000000b2       0x34 CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
  .ARM.attributes
-                0x000000e6       0x34 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
+                0x000000e6       0x34 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
  .ARM.attributes
-                0x0000011a       0x34 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+                0x0000011a       0x34 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
  .ARM.attributes
-                0x0000014e       0x34 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
+                0x0000014e       0x34 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+ .ARM.attributes
+                0x00000182       0x34 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
 
-.debug_frame    0x00000000      0x218
+.debug_frame    0x00000000      0x280
  .debug_frame   0x00000000       0x28 CMakeFiles/STM32F4xx.dir/main.c.obj
  .debug_frame   0x00000028       0xe0 CMakeFiles/STM32F4xx.dir/src/LL/System/RCC_LL.c.obj
  .debug_frame   0x00000108       0x20 CMakeFiles/STM32F4xx.dir/src/LL/System/GPIO_LL.c.obj
- .debug_frame   0x00000128       0x20 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
- .debug_frame   0x00000148       0x34 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
- .debug_frame   0x0000017c       0x9c CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
+ .debug_frame   0x00000128       0x68 CMakeFiles/STM32F4xx.dir/src/LL/Timers/SYSTICK_LL.c.obj
+ .debug_frame   0x00000190       0x20 CMakeFiles/STM32F4xx.dir/src/Interrupts/Timer_Interrupts.c.obj
+ .debug_frame   0x000001b0       0x34 CMakeFiles/STM32F4xx.dir/src/LL/USART/USART2_LL.c.obj
+ .debug_frame   0x000001e4       0x9c CMakeFiles/STM32F4xx.dir/src/LL/USART/USART_Base_LL.c.obj
